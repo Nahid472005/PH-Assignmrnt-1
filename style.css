@@ -30,5 +30,21 @@ header {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    display: grid;
+    justify-content: center;
+    align-items: center;
     
+}
+.header-content{
+  color: #FFFFFF;
+  text-align: center;
+  display: grid;
+  gap: 20px;
+}
+.header-content button{
+  width: 200px;
+  padding: 14px 20px;
+  display: block;
+  margin: auto;
+  margin-top: 400px;
 }
