@@ -12,6 +12,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
+    />
   </head>
   <body>
     <nav>
@@ -21,7 +22,7 @@
       </div>
       <!-- menu list -->
       <div>
-        <ul>
+        <ul id="menu-bar">
           <li><a href=""></a>Speakers</li>
           <li><a href=""></a>Schedule</li>
           <li><a href=""></a>Tracks</li>
@@ -37,7 +38,7 @@
     <!-- Header -->
     <header>
       <div class="header-content">
-        <h1>Code. Connect. Create</h1>
+        <h1 class="font">Code. Connect. Create</h1>
         <p>
           Join 4,000+ engineers, founders, and builders at the premier
           developer<br />
@@ -49,5 +50,89 @@
         <button class="button-rn">Register Now</button>
       </div>
     </header>
+    <!-- meet the speaker section -->
+    <main>
+      <section>
+        <h1 class="font">Meet the speakers</h1>
+        <div class="speaker-list">
+          <div class="speaker">
+            <img src="./assets/andrej.png" alt="" />
+            <p class="catagory">AI / ML</p>
+            <h3><strong>Andrej Karpathy</strong></h3>
+            <p>Pretraining team, Anthropic</p>
+          </div>
+          <div class="speaker">
+            <img src="./assets/demis.png" alt="" />
+            <p class="catagory">Cloud & Devops</p>
+            <h3><strong>Demis Hassabis</strong></h3>
+            <p>Co-Founder and CEO, Google DeepMind</p>
+          </div>
+          <div class="speaker">
+            <img src="./assets/gary.png" alt="" />
+            <p class="catagory">Frontend</p>
+            <h3><strong>Gary Marcus</strong></h3>
+            <p>Staff Engineer, Vercel</p>
+          </div>
+          <div class="speaker">
+            <img src="./assets/mustafa.png" alt="" />
+            <p class="catagory">SecurityL</p>
+            <h3><strong>Mustafa Suleyman</strong></h3>
+            <p>CEO of Microsoft AI</p>
+          </div>
+        </div>
+      </section>
+      <!-- Spot Section -->
+      <section class="spot-section">
+        <h1 class="font">Secure Your Spot</h1>
+        <p>Early-bird pricing ends August 15, 2026.</p>
+        <div class="pricing-bar">
+          <!-- card 1 -->
+          <div class="card">
+            <h5>STANDARD</h5>
+            <h2>$399</h2>
+            <span>Per person</span>
+            <ul>
+              <li>Access to all 3 conference days</li>
+              <li>48 curated technical talks</li>
+              <li>2 workshop sessions</li>
+              <li>Networking lunch & coffee breaks</li>
+              <li>Conference swag bag</li>
+              <li>Digital recordings (30 days)</li>
+            </ul>
+            <button>Get Standard</button>
+          </div>
+          <!-- card 2 -->
+          <div class="card Pro">
+            <h5>Pro</h5>
+            <h2>$749</h2>
+            <span>per person</span>
+            <ul>
+              <li>Everything in Standard</li>
+              <li>Unlimited workshop access</li>
+              <li>Speaker meet & greet</li>
+              <li>VIP networking dinner</li>
+              <li>Lifetime recording access</li>
+              <li>1-on-1 mentorship (30 min)</li>
+            </ul>
+            <button>Get Pro</button>
+          </div>
+          <!-- Card 3 -->
+          <div class="card">
+            <h5>Team</h5>
+            <h2>$5,999</h2>
+            <span>up to 10 people</span>
+            <ul>
+              <li>Everything in Pro (10 seats)</li>
+              <li>Dedicated team lounge access</li>
+              <li>Private workshop booking</li>
+              <li>Company logo on event page</li>
+              <li>Recruitment booth (1 day)</li>
+              <li>Priority customer support</li>
+            </ul>
+            <button>Contact Us</button>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>

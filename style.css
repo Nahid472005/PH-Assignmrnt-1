@@ -9,7 +9,7 @@ nav {
   align-items: center;
   padding: 23px 115.5px;
 }
-ul {
+#menu-bar {
   display: flex;
   list-style: none;
   gap: 20px;
@@ -26,26 +26,131 @@ header {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url(./assets/banner.jpg);
-    height: 90vh;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    display: grid;
-    justify-content: center;
-    align-items: center;
-    
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.header-content{
-  color: #FFFFFF;
+.header-content {
+  color: #ffffff;
   text-align: center;
   margin-top: 130px;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 20px;
 }
-.header-content button{
+.font {
+  font-family: "Inter", sans-serif;
+  font-size: 72px;
+}
+.header-content button {
   width: 200px;
   padding: 14px 20px;
   display: block;
-  margin: auto;
-  margin-top: 400px;
+  margin: 20px auto;
+  margin-top: 300px;
+}
+section {
+  width: 85%;
+  margin: 80px auto;
+}
+section h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 50px;
+}
+.speaker-list {
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
+  gap: 20px;
+}
+.speaker {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+.speaker img {
+  width: 100%;
+}
+.speaker h3 {
+  padding-left: 15px;
+  margin-top: 8px;
+}
+.speaker p {
+  padding-left: 15px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+}
+.catagory {
+  color: #2563eb;
+  padding-left: 15px;
+  margin-top: 8px;
+}
+.spot-section {
+  width: 71%;
+  margin: 80px auto;
+}
+.spot-section h1 {
+  text-align: center;
+  font-size: 35px;
+}
+.spot-section p {
+  text-align: center;
+  color: #575757;
+  margin: 10px 0 30px;
+}
+.pricing-bar {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+.card {
+  width: 300px;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+.card h5 {
+  color: #888888;
+  margin-bottom: 10px;
+}
+.card h2 {
+  font-size: 35px;
+  margin-bottom: 5px;
+}
+.card span {
+  color: #888888;
+  font-size: 14px;
+}
+.card ul {
+  margin: 25px 0;
+  display: block;
+  padding-left: 20px;
+}
+.card ul li {
+  margin-bottom: 10px;
+}
+.card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: white;
+}
+/* pro card */
+.pro {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+}
+.pro,
+.pro span{
+  color: #1d4ed8;
+}
+.pro button{
+  background: #2563eb;
+  color: white;
+  border: none;
 }
